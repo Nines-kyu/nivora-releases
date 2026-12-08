@@ -18,9 +18,14 @@ Nivora is a fast download manager for Windows. It splits each file into segments
 - **Video and audio.** Paste a page from a video site, and Nivora lists its formats, qualities, audio tracks and subtitles. It uses [yt-dlp](https://github.com/yt-dlp/yt-dlp) to read pages, and *Update now* in Settings keeps yt-dlp current.
   - Playlists and channels are added as a batch.
   - HLS and DASH streams are downloaded by Nivora's own engine, and live streams can be recorded.
+  - The *Most compatible (H.264 + AAC)* format makes an MP4 that plays in messaging apps, on phones and on TVs. It re-encodes only when it has to.
   - [ffmpeg](https://ffmpeg.org) merges and converts the streams; Nivora installs it for you when needed.
+- **Share links.** Paste a public link from Google Drive, Dropbox, OneDrive (personal), MediaFire or Pixeldrain, and Nivora downloads it like any other file, with pause, resume and full speed.
+  - A shared folder opens a file picker: choose the files you want, and they keep their folders. Dropbox folders arrive as one .zip.
+  - A link that needs a sign-in, a captcha or a wait for a download limit shows *Open in browser* instead of failing.
+  - MEGA files and folders work too.
 - **Torrents.** Magnet links and .torrent files, with seeding limits. Nivora can open them from your browser and from Explorer.
-- **Link resolvers** (experimental). Real-Debrid, AllDebrid, Premiumize and TorBox turn file-host links into direct links Nivora downloads. MEGA links work too.
+- **Link resolvers** (experimental). Real-Debrid, AllDebrid, Premiumize and TorBox turn file-host links into direct links Nivora downloads.
 - **Nivora Connect**, a browser extension for Chrome, Edge and Firefox:
   - Downloads you start in the browser go to Nivora, with the cookies a login needs.
   - The popup lists the videos on the page.
