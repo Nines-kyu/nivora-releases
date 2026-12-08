@@ -24,6 +24,11 @@ Nivora is a fast download manager for Windows. It splits each file into segments
   - A shared folder opens a file picker: choose the files you want, and they keep their folders. Dropbox folders arrive as one .zip.
   - A link that needs a sign-in, a captcha or a wait for a download limit shows *Open in browser* instead of failing.
   - MEGA files and folders work too.
+- **Packages and archives.** Downloads that belong together show as one package: links you send together, cloud and MEGA folders, and multi-part archives.
+  - When a package finishes, Nivora extracts it for you: ZIP, 7z, RAR and multi-part archives, with the 7-Zip that comes with Nivora.
+  - Password-protected archives try your saved passwords first. If none works, Nivora asks you once.
+  - A damaged or missing part is named, and you can download it again.
+  - Extracted files get the same safety checks as downloads. Settings → Archives chooses how extraction works.
 - **Torrents.** Magnet links and .torrent files, with seeding limits. Nivora can open them from your browser and from Explorer.
 - **Link resolvers** (experimental). Real-Debrid, AllDebrid, Premiumize and TorBox turn file-host links into direct links Nivora downloads.
 - **Nivora Connect**, a browser extension for Chrome, Edge and Firefox:
@@ -37,7 +42,7 @@ Nivora is a fast download manager for Windows. It splits each file into segments
   - A program disguised as a document is flagged.
   - Risky file types ask before they open.
   - An optional blocklist refuses known malware sites.
-- **Light when idle.** In the tray Nivora uses about 2 MB in Task Manager and no CPU. It doesn't poll: nothing runs until there is something to do.
+- **Light when idle.** In the tray Nivora uses about 2 MB in Task Manager and no CPU. It doesn't poll: nothing runs until there is something to do. The installed Nivora's browser helper for Nivora Connect, which runs while your browser is open, uses under 1 MB too.
 - **Dark and light themes,** with an accent color of your choice.
 
 ## Screenshots
