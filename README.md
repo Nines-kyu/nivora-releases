@@ -16,6 +16,7 @@ Nivora is a fast download manager for Windows. It splits each file into segments
   - Checksum checks.
   - Download links that expire are refreshed.
 - **Video and audio.** Paste a page from a video site, and Nivora lists its formats, qualities, audio tracks and subtitles. It uses [yt-dlp](https://github.com/yt-dlp/yt-dlp) to read pages, and *Update now* in Settings keeps yt-dlp current.
+  - Every resolution a page offers is listed, not just the common ones.
   - Playlists and channels are added as a batch.
   - HLS and DASH streams are downloaded by Nivora's own engine, and live streams can be recorded.
   - The *Most compatible (H.264 + AAC)* format makes an MP4 that plays in messaging apps, on phones and on TVs. It re-encodes only when it has to.
@@ -36,6 +37,12 @@ Nivora is a fast download manager for Windows. It splits each file into segments
   - The popup lists the videos on the page.
   - Magnet links open in Nivora.
   - The right-click menu downloads every link on a page.
+- **Saved site logins.** Save a site's login once, and Nivora uses it for that site's links.
+  - Save one from the right-click menu in Nivora Connect, or in Settings → Site logins → **Add…**.
+  - Logins are stored encrypted on this PC and never leave it.
+  - They are used for links added through remote access, or typed or pasted into Nivora.
+  - Save several logins for one site, and Nivora asks which one to use.
+  - When a login stops working, Nivora warns you instead of failing quietly.
 - **Remote access** (off by default). A small web page to add and manage downloads on this PC from your phone, at home or over Tailscale, behind a password.
 - **Safe by default.**
   - Finished files get Windows' Mark of the Web and are scanned by your antivirus.
